@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        
+        header {
+            width: 100%;
+            background: azure;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        nav {
+            /* background: rgba(0,0,0,0.100); */
+            padding: 10px;
+            font-size: 25px;
+            font-family: cursive;
+        }
+
+        nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: black;
+            background: rgba(0,0,0,0.100);
+        }
+
+        nav a:hover {
+            color: chocolate;
+        }
+
+        .logo {
+            font-size: 35px;
+            font-weight: bold;
+            color: chocolate;
+            font-family: cursive;
+        }
+
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            /* background-image: url(https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQ7YF4iWS6bDUxut5gE29RifwRlHXS3y8FIRxjD2RlWV2QupYKfbTg7a7Q2EKEa5bfHh8FkmtqEMTjGMmEbLGk6ObZLeLqXE84Hc-fc798RaW0AK0w);
+            background-repeat: no-repeat;
+            background-size: 100vw 100vh    ;
+            background-attachment: fixed; */
+        } 
+
+    
+        .center-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+            /* background-color: #667eea; */
+        }
+
+        
+        .login-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 400px;
+            /* animation: fadeIn 1s ease-in-out; */
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        
+        .login-form h2 {
+            text-align: center;
+            color: white;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .login-form p {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 30px;
+            /* background-color: #667eea; */
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            color: white;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            font-size: 16px;
+            outline: none;
+            transition: background 0.3s ease;
+        }
+
+        .input-group input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .input-group input:focus {
+            background: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(45deg, red,orange);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        
+        .links {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+        .footer {
+            width: 100%;
+            background: azure;
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+            color: black;
+            font-weight: bold;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            font-size: 20px;
+        }
+
+        .links a:hover {
+            color: white;
+        }
+       
+
+        
+        @media (max-width: 480px) {
+            .login-container {
+                padding: 20px;
+                margin: 20px;
+            }
+
+            .login-form h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><b>Fort travelling 🏔️</b></div>
+
+        <nav>
+            <a href="project1.html">Home</a>
+            <a href="destination.html">Destination</a>
+            <a href="room.html">Room</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    
+    <div class="center-container">
+        <div class="login-container">
+            <div class="login-form">
+                <h2>Welcome Back</h2>
+                <p>Please sign in to your account</p>
+
+                <form action="#" method="post">
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+
+                    <button type="submit" class="login-btn">Login</button>
+                </form>
+
+                <div class="links">
+                    <a href="#">Forgot Password?</a>
+                    <a href="signin.html">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        © www.forttravelling.com
+    </div>
+
+</body>
+</html>

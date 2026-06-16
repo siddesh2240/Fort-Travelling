@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Booking</title>
+  
+    <style>
+         @import url('https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=BBH+Sans+Hegarty&family=Momo+Signature&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tiro+Devanagari+Marathi:ital@0;1&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-image: url('https://visme.co/blog/wp-content/uploads/2017/07/50-Beautiful-and-Minimalist-Presentation-Backgrounds-013.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+    
+        header {
+            width: 90%;
+            background: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            font-family: cursive;
+        }
+
+        .logo {
+            font-size: 35px;
+            font-weight: bold;
+            color: chocolate;
+            font-family: cursive;
+        }
+
+        nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: black;
+            font-size: 25px;
+            font-weight: 500;
+            background: rgba(0,0,0,0.100);
+        }
+
+        nav a:hover {
+            color: chocolate;
+        }
+
+        
+        .content {
+            text-align: center;
+            margin-top: 50px;
+            color: white;
+        }
+
+        .content h1 {
+            font-size: 50px;
+            margin-bottom: -10px;
+            color: gold;
+        }
+
+        .content h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 18px;
+            color: #ffeabb;
+        }
+
+        
+        .booking-box {
+            width: 80%;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+            backdrop-filter: blur(10px);
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            padding: 15px;
+        }
+
+        .booking-box select {
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            background: rgba(255,255,255,0.8);
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .booking-box label {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        
+ .btn-book {
+    margin-top: 30px;
+    padding: 15px 50px;
+    font-size: 25px;
+    border: none;
+    border-radius: 30px;
+    background: gold;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: block;
+    margin-left: 600px;
+    margin-right: auto;     
+}
+
+
+        .btn-book:hover {
+            background: white;
+            color: brown;
+            transform: scale(1.05);
+        }
+
+        h4 {
+            text-align: center;
+            color: yellow;
+            font-size: 25px;
+            margin-top: 30px;
+        }
+        .footer {
+            width: 100%;
+            background: azure;
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+            color: black;
+            font-weight: bold;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            font-size: 20px;
+            font-family: cursive;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Fort Travelling 🏔️</div>
+    <nav>
+        <a href="project1.html">Home</a>
+        <a href="destination.html">Destination</a>
+        <a href="room.html">Room</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="content">
+    <h1>Book Your Room Now</h1>
+    <h2>Book Your Stay</h2>
+    <p>Fusce erat dui, venenatis et erat in, vulputate dignissim lacus.  
+    Donec vitae tempus dolor, sit amet elementum lorem.  
+    Ut cursus tempor turpis.</p>
+</section>
+
+<div class="booking-box">
+
+    <div class="grid-container">
+
+        <div>
+            <label>Check-in</label>
+            <select>
+                <option hidden>Select Check-in</option>
+                <option>20-12-2025</option>
+                <option>21-12-2025</option>
+                <option>22-12-2025</option>
+                <option>23-12-2025</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Check-out</label>
+            <select>
+                <option hidden>Select Check-out</option>
+                <option>23-12-2025</option>
+                <option>24-12-2025</option>
+                <option>25-12-2025</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Adults</label>
+            <select>
+                <option hidden>Adults</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Children</label>
+            <select>
+                <option hidden>Children</option>
+                <option>0</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+            </select>
+        </div>
+
+    </div>
+
+    <center>
+        <button class="btn-book">Book Now</button>
+    </center>
+
+</div>
+
+<h4>AMAZING HOTEL IN FRONT OF SEA</h4>
+<div class="footer">
+        © www.forttravelling.com
+    </div>
+
+</body>
+</html>

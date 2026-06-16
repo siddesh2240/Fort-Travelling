@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Form</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e8f6ff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+fieldset {
+    width: 380px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #4a90e2;
+    background: white;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+legend {
+    padding: 0 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #4a90e2;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #888;
+}
+
+.gender-box {
+    display: flex;
+    gap: 10px;
+    padding-top: 5px;
+}
+
+button {
+    background: #4a90e2;
+    border: none;
+    padding: 12px;
+    color: white;
+    font-size: 17px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #357ac9;
+}
+</style>
+
+</head>
+<body>
+
+<fieldset>
+    <legend>Details</legend>
+
+    <form>
+
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your Email">
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter your Password">
+
+        <label>DOB:</label>
+        <input type="date">
+
+        <label>Gender:</label>
+        <div class="gender-box">
+            <label><input type="radio" name="Gender"> Male</label>
+            <label><input type="radio" name="Gender"> Female</label>
+            <label><input type="radio" name="Gender"> Other</label>
+        </div>
+
+        <label>Contact No:</label>
+        <input type="tel" minlength="10" maxlength="10" placeholder="Enter your Contact No">
+
+        <label>Age:</label>
+        <input type="number" min="18" max="80" placeholder="Enter your Age">
+
+        <label>Address:</label>
+        <input type="text" placeholder="Enter your Address">
+
+        <label>Education:</label>
+        <select>
+            <option hidden>Select Education</option>
+            <option>Btech</option>
+            <option>MSC</option>
+            <option>BE</option>
+            <option>BBA</option>
+            <option>MBA</option>
+        </select>
+
+        <button type="submit">Sign In</button>
+
+    </form>
+</fieldset>
+
+</body>
+</html>
